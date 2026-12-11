@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TANG XIAO · 集齐五个我</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IM+Fell+English:ital@0;1&family=Noto+Sans+SC:wght@400;500;700;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head></head>
+<body>
+
+<!-- ============ 顶部导航 ============ -->
+<header class="topnav" id="topnav">
+  <a class="brand" href="#hero"><span class="brand-dot">T</span><span class="brand-name">TANG XIAO</span></a>
+  <nav class="nav-links">
+    <a href="#story">叙事基石</a>
+    <a href="#career">经历图谱</a>
+    <a href="#about">关于我</a>
+    <a href="#arsenal">秘密武器</a>
+  </nav>
+  <button class="btn-catch" id="catchBtn">抓住我 <span>→</span></button>
+</header>
+
+<!-- ============ 第 1 屏 HERO · 工牌 ============ -->
+<section class="hero" id="hero">
+  <div class="hero-title-wrap">
+    <h1 class="hero-title">TANG XIAO</h1>
+  </div>
+
+  <!-- 工牌：挂绳 + 证件卡 -->
+  <div class="id-badge" id="idBadge">
+    <div class="badge-clip"></div>
+    <div class="badge-lanyard"></div>
+    <div class="badge-card glow-ring">
+      <div class="badge-stripe">CONTENT STRATEGIST · 2026</div>
+      <div class="badge-photo">
+        <img src="assets/img/id-photo.png" alt="汤潇 · 3D 潮玩形象半身照">
+        <span class="badge-photo-tag">ID PHOTO</span>
+      </div>
+      <div class="badge-info">
+        <div class="badge-name">汤潇</div>
+        <div class="badge-role">CONTENT STRATEGIST</div>
+        <div class="badge-dept">内容策略 · 上海</div>
+      </div>
+      <div class="badge-foot">
+        <div class="badge-barcode"></div>
+        <span class="badge-id">NO. 0719-2026</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-figure">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto">
+      <source src="assets/videos/work-girl.mp4" type="video/mp4">
+    </video>
+    <div class="hello-bubble" id="helloBubble">Hi, I'm TANG XIAO <span class="wave">👋</span></div>
+  </div>
+  <div class="hero-role" id="heroRole">
+    <div class="role-line"></div>
+    <div class="role-text">
+      <div class="role-en">CONTENT STRATEGIST</div>
+      <div class="role-cn">内容策略</div>
+    </div>
+  </div>
+  <div class="hero-bottom">
+    <a class="pill" href="#story">拆开我的第一封信 <span>↓</span></a>
+    <div class="hero-meta">SHANGHAI · 2026</div>
+  </div>
+  <div class="scroll-hint"><span></span>SCROLL</div>
+</section>
+
+<!-- ============ 第 2 屏 花卉抽信 · 教育 + 作品集 ============ -->
+<section class="story" id="story">
+  <div class="story-stage">
+    <svg class="flowers" id="flowers" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <g id="bloom">
+          <path d="M0 0 C -18 -26, -34 -12, -22 6 C -36 18, -14 34, 0 16 C 14 34, 36 18, 22 6 C 34 -12, 18 -26, 0 0 Z" fill="#f2b8c6"/>
+          <circle cx="0" cy="8" r="7" fill="#e8925f"/>
+        </g>
+        <g id="leaf">
+          <path d="M0 0 C 18 -22, 46 -20, 52 2 C 40 20, 14 18, 0 0 Z" fill="#a9c4a2"/>
+        </g>
+      </defs>
+      <g class="vines" fill="none" stroke="#8fae8c" stroke-width="2.2" stroke-linecap="round">
+        <path d="M-20 880 C 180 700, 120 460, 320 300 C 460 190, 560 250, 700 120"/>
+        <path d="M1460 890 C 1260 720, 1320 470, 1120 310 C 980 200, 900 260, 760 130"/>
+      </g>
+      <g class="petals">
+        <use href="#bloom" x="120" y="720" transform="rotate(-12 120 720)"/>
+        <use href="#leaf" x="230" y="640" transform="rotate(40 230 640)"/>
+        <use href="#bloom" x="320" y="470" transform="rotate(18 320 470)"/>
+        <use href="#leaf" x="420" y="400" transform="rotate(-30 420 400)"/>
+        <use href="#bloom" x="250" y="300" transform="rotate(8 250 300)"/>
+        <use href="#bloom" x="1320" y="730" transform="rotate(14 1320 730)"/>
+        <use href="#leaf" x="1210" y="650" transform="rotate(140 1210 650)"/>
+        <use href="#bloom" x="1120" y="480" transform="rotate(-16 1120 480)"/>
+        <use href="#leaf" x="1020" y="410" transform="rotate(200 1020 410)"/>
+        <use href="#bloom" x="1190" y="310" transform="rotate(6 1190 310)"/>
+        <use href="#bloom" x="700" y="150"/>
+      </g>
+    </svg>
+
+    <!-- 信封场景：第 1 封信 · 拆开仪式 -->
+    <div class="envelope-scene" id="envelopeScene">
+      <div class="letter-index">LETTER 01 <span>/ 03</span></div>
+      <div class="envelope" id="envelope">
+        <div class="env-letter"><span>TO WHOM IT MAY CONCERN</span></div>
+        <div class="env-body"></div>
+        <div class="env-flap"></div>
+        <div class="env-seal">TX</div>
+        <div class="seal-bits"></div>
+      </div>
+      <div class="env-caption">第一封信 · 向下滚动亲手拆开</div>
+      <div class="env-arrow">↓</div>
+    </div>
+
+    <!-- 拆开后的信笺内容 -->
+    <div class="story-content" id="storyContent">
+      <!-- IP 形象：看剧女孩在标题右上方，玄学女孩在最右上 -->
+      <div class="side-figure side-drama glow-ring ring-always">
+        <video autoplay muted loop playsinline preload="metadata"><source src="assets/videos/drama-girl.mp4" type="video/mp4"></video>
+        <span class="side-tag">看剧女孩 · 共情力</span>
+      </div>
+      <div class="side-figure side-right glow-ring ring-always">
+        <video autoplay muted loop playsinline preload="metadata"><source src="assets/videos/tarot-girl.mp4" type="video/mp4"></video>
+        <span class="side-tag">玄学女孩 · 好奇心</span>
+      </div>
+
+      <div class="story-heading">
+        <div class="eyebrow">LETTER 01 OPENED / 叙事基石</div>
+        <h2>始于文字，<br>终于增长。</h2>
+        <p class="story-sub">热爱本身就是一种天赋</p>
+      </div>
+
+      <div class="letter-cards">
+        <article class="letter-card glow-ring sheen" data-tilt>
+          <div class="letter-tag">01 · 学术档案</div>
+          <h3>中山大学 · 英语笔译硕士</h3>
+          <p>均分 4.1/4.5（Top 5%），综合成绩专业第一。二外德语，研究方向为影视剧本地化翻译与创意写作。</p>
+          <p class="sub">扬州大学 · 英语教育本科</p>
+          <div class="cert-row">
+            <span>CATTI 二级笔译</span><span>英语专八</span><span>计算机二级</span><span>CMA 美国管理会计师</span>
+          </div>
+        </article>
+
+        <article class="letter-card glow-ring sheen" data-tilt>
+          <div class="letter-tag">02 · 研究洞察</div>
+          <h3>懂跨文化叙事，<br>也懂用户情绪。</h3>
+          <p>深耕影视剧本地化翻译与创意写作，熟悉欧美流媒体生态，热爱欧美日韩文学、影视与艺术。</p>
+          <p class="sub">网文 · 短剧 · 乙游爱好者 / AI 漫剧深度用户</p>
+        </article>
+
+        <article class="letter-card letter-card--writing glow-ring sheen" data-tilt>
+          <div class="letter-tag">03 · 创意写作作品集 · 四篇</div>
+          <h3>四个故事，<br>四种共情。</h3>
+          <p class="typewriter">“Why could I see you every morning then?”</p>
+          <p class="typewriter">“I wanted her to be my COMRADE but in the end I turned out to be an AWOL.”</p>
+          <div class="story-buttons">
+            <button class="story-open bus-hot" data-story="bus">Bus No.308</button>
+            <button class="story-open" data-story="comrade">Comrade &amp; AWOL</button>
+            <button class="story-open" data-story="lemon">Day-Old Lemon Tea</button>
+            <button class="story-open" data-story="pipe">Pipe Dream / Wake Up</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="story-punch">始于对文字与故事的共情，终于对内容策略的系统判断。</div>
+
+      <!-- 串联引导：第 1 封读完 → 第 2 封（实习足迹） -->
+      <a class="next-letter" href="#internships">
+        <span class="nl-index">LETTER 02 / 03</span>
+        <span class="nl-envelope">✉</span>
+        <span class="nl-text">故事读完，去看看我如何起步 <b>下一封 · 实习足迹 ↓</b></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 实习足迹 ============ -->
+<section class="internships" id="internships">
+  <div class="section-head">
+    <div class="eyebrow">EARLY DAYS / 实习足迹</div>
+    <h2>梦开始的地方。</h2>
+  </div>
+  <div class="intern-grid">
+    <article class="intern-card sheen" data-tilt>
+      <div class="intern-top"><span class="intern-badge">实习 01</span><span class="intern-date">2023.03 — 2023.06</span></div>
+      <h3>西山居游戏 ·《剑侠世界3》<br>项目管理实习</h3>
+      <div class="intern-metrics">
+        <div><strong>50万+</strong><span>直播观看</span></div>
+        <div><strong>1万+</strong><span>弹幕互动</span></div>
+        <div><strong>3套</strong><span>0→1 机制</span></div>
+      </div>
+      <ul>
+        <li><b>供应商管理</b>：搭建项目供应商库、简化筛选流程，为活动与物料制作提供长线支持。</li>
+        <li><b>库存管理</b>：搭建库存管理看板，对接供应商完成游戏周边打版、库存与出库。</li>
+        <li><b>财务管理</b>：建立全年费用明细管理表，落实报销、定期反馈费用数据。</li>
+        <li><b>直播统筹</b>：撰写台本、协调设计与外部供应商，推动 1 场大型游戏直播活动落地。</li>
+        <li><b>文案策划</b>：撰写官网、公众号、活动页创意文案及大型年会主持人稿。</li>
+      </ul>
+    </article>
+
+    <article class="intern-card sheen" data-tilt>
+      <div class="intern-top"><span class="intern-badge">实习 02</span><span class="intern-date">2023.06 — 2023.11</span></div>
+      <h3>字节跳动 TikTok 国际电商<br>美国 MCN 运营实习</h3>
+      <div class="intern-metrics">
+        <div><strong>11家</strong><span>美区 MCN 0→1</span></div>
+        <div><strong>4万+</strong><span>单场观看</span></div>
+        <div><strong>+40%</strong><span>月 GMV 环比</span></div>
+      </div>
+      <ul>
+        <li><b>MCN 孵化</b>：主导 TTSP 入驻、账号冷启与选品，首周单场 GMV 破 $2000，开播周期 7→4 天。</li>
+        <li><b>机制搭建</b>：机构分层管理，头部流量反哺+奖金赛马，中腰部混品联播提转化。</li>
+        <li><b>直播运营</b>：提炼达人痛点、优化人货场话术，设计抽奖福袋（转粉率 +12%）。</li>
+        <li><b>活动运营</b>：黑五策划 NY/LA 线下 Bootcamp，tag 投稿单日峰值 +126%，沉淀 500+ 达人池。</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 工作经历 ============ -->
+<section class="career" id="career">
+  <div class="section-head">
+    <div class="eyebrow">CAREER LEAP / 工作经历</div>
+    <h2>让好内容生根，让新用户自来</h2>
+    <p class="career-sub">经历海外业务0-1和1-10，懂用户，懂内容，也懂营销，以数据定锚，以判断破局。</p>
+  </div>
+  <div class="career-figure">
+    <video autoplay muted loop playsinline preload="metadata" id="footballVideo">
+      <source src="assets/videos/football-girl.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="career-grid">
+    <article class="job-card sheen" data-tilt data-face="busy">
+      <div class="job-badges"><span>🏆 创作者生命周期</span><span>🏆 冷启策略</span><span>🏆 好内容评级</span></div>
+      <div class="job-company">喜马拉雅 · 播客事业部</div>
+      <h3>创作者增长运营</h3>
+      <div class="job-date">2024.07 — 2025.05</div>
+      <!-- 播客播放器 -->
+      <div class="podcast-player" data-podcast>
+        <button class="pod-play" aria-label="播放播客">▶</button>
+        <div class="pod-meta">
+          <div class="pod-title">播客 · 创作者增长手记 <span class="pod-live">EP.08</span></div>
+          <div class="pod-wave" aria-hidden="true"></div>
+        </div>
+        <div class="pod-time">00:42 / 06:45</div>
+      </div>
+      <div class="job-metrics">
+        <div><strong>+4<small>%</small></strong><span>赛道 DAU3 逆势</span></div>
+        <div><strong>490<small>w</small></strong><span>季度会员收入</span></div>
+        <div><strong>+16<small>%</small></strong><span>LV8+ 周新增声音</span></div>
+        <div class="metric-long"><strong>34%→68%</strong><span>高价值主播建联率</span></div>
+      </div>
+      <ul>
+        <li><b>内容供给体系</b>：搭建头部会员选题库与分层供给机制，对接头部主播/MCN 30+，新增会员头部专辑 40 张，《全球博弈和大国崛起》播放破千万，带动季度会员收入 490w。</li>
+        <li><b>社群运营策略</b>：0→1 搭建七大高价值主播社群，覆盖 1000+ LV8+ 创作者，高价值主播建联率由 34% 提升至 68%；策划「奥运在巴黎」「暗夜迷踪」等社区活动。</li>
+        <li><b>冷启引入策略</b>：建立站外优质内容 RSS 引入与评级机制，制作 78 张专辑、7.9k+ 声音、200w+ 有效播放，冷启好内容成功率 +12%，赛道 DAU3 逆势 +4%。</li>
+      </ul>
+    </article>
+
+    <article class="job-card sheen" data-tilt data-face="jump">
+      <div class="job-badges"><span>🏆 A/B 测试</span><span>🏆 商业化撮合</span><span>🏆 大促运营</span></div>
+      <div class="job-company">字节跳动 · 国际支付</div>
+      <h3>用户增长运营</h3>
+      <div class="job-date">2025.06 — 2026.02</div>
+      <div class="job-metrics">
+        <div><strong>125<small>w</small></strong><span>季度授信用户数</span></div>
+        <div><strong>60<small>w+美金</small></strong><span>引资规模</span></div>
+        <div><strong>9000<small>+</small></strong><span>共资合作商家达人</span></div>
+        <div><strong>+117<small>%</small></strong><span>贴息覆盖度环比</span></div>
+      </div>
+      <ul>
+        <li><b>商家达人分层策略</b>：搭建「腰尾部规模化触达 — 高潜招募 — 头部闭门会 1v1 谈判」分层运营体系，半年共资合作商家达人 9000+。</li>
+        <li><b>品牌撮合策略</b>：建立品牌—达人—场景撮合机制，对接华为、小米、三星等 30+ 品牌；Huawei Watch FIT 期间产出 10 条 20w+ 爆款，BNPL 订单 +1120%、GMV +1396%，华为新品 ROAS 达 12。</li>
+        <li><b>大促与资源位体系</b>：A/B 测试资源位效率漏斗，落地 Double 9/10/11/12 四场大促 + 7 场行业活动，合作达人商家 1200+，贴息覆盖度环比 +117%、新增授信 +125w。</li>
+      </ul>
+    </article>
+
+    <article class="job-card sheen" data-tilt data-face="cheer">
+      <div class="job-badges"><span>🏆 整合营销 PMO</span><span>🏆 用户分层触达</span><span>🏆 资源位产品迭代</span></div>
+      <div class="job-company">滴滴 · 国际化零售部门</div>
+      <h3>用户增长运营</h3>
+      <div class="job-date">2026.02 — 2026.09</div>
+      <div class="job-metrics">
+        <div><strong>R$12<small>Mn</small></strong><span>世界杯周期 GMV</span></div>
+        <div><strong>+173<small>%</small></strong><span>DAC uplift</span></div>
+        <div><strong>+8<small>pp</small></strong><span>首页 CTR</span></div>
+        <div><strong>+26<small>pp</small></strong><span>落地页 CTR</span></div>
+      </div>
+      <ul>
+        <li><b>整合营销</b>：全年营销活动体系搭建，结合优质供给打造「Drinks weekend」「99basket」「99 品牌日」等活动和时段会场，沉淀可复用 SOP。</li>
+        <li><b>流量运营</b>：搭建频道页资源位效率体系，结合产品迭代落地页效率提升，以 A/B 测试驱动资源位决策，首页 CTR +8pp、落地页 CTR +26pp、DAC uplift +173%；用 Gemini / Midjourney / Codex 生成素材提效，WhatsApp/Push/Email 六维触达。</li>
+        <li><b>世界杯大促</b>：主分会场矩阵 + 脉冲式发券，引入百事/亿滋/百威等品牌预算 $20w；波峰日 GMV +262%、订单 +215%，周期 GMV 达 R$12Mn。</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 关于我 · 总结 ============ -->
+<!-- ============ 关于我 · 总结 ============ -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="about-head">
+      <div class="eyebrow">ABOUT ME / 关于我</div>
+      <h2>一个有内容审美和懂增长逻辑的内容策略</h2>
+      <p class="about-sub">管用户怎么来，更管用户离不开</p>
+    </div>
+    <div class="about-pillars">
+      <div class="pillar">
+        <span class="pillar-num">01</span>
+        <h4>内容洞察</h4>
+        <p>懂内容生态与用户情绪，擅长判断什么内容值得做、为谁做、怎么做。</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num">02</span>
+        <h4>内容供给</h4>
+        <p>懂小红书 / B站 / 抖音 / 红果 / TikTok 生态，搭建供给机制、打造爆款话题。</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num">03</span>
+        <h4>内容增长</h4>
+        <p>以数据定锚，做拉新、分发、转化与商业化，让好内容被对的人看见。</p>
+      </div>
+    </div>
+    <div class="about-bottom">
+      <div class="about-copy">
+        <p>ENFJ 水瓶座，热情开朗，擅长跨部门沟通，责任心和执行力强；熟悉欧美流媒体生态，热爱欧美日韩文学、影视与艺术。</p>
+        <div class="about-tags">
+          <span>内容洞察</span><span>内容供给</span><span>内容增长</span>
+        </div>
+      </div>
+      <div class="about-quote">
+        <span class="quote-mark">“</span>
+        <p>懂感性的内容，<br>也做理性的策略。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 秘密武器库 ============ -->
+<section class="arsenal" id="arsenal">
+  <div class="section-head">
+    <div class="eyebrow">SECRET ARSENAL / 秘密武器</div>
+    <h2>我的工具箱。</h2>
+  </div>
+  <div class="arsenal-grid">
+    <div class="weapon" data-tilt>
+      <div class="weapon-inner">
+        <div class="weapon-front"><span>01</span><div class="weapon-glyph">文</div><h4>语言与翻译</h4><p>CATTI 二级笔译 · 英语专八 · 英语笔译硕士 · 二外德语</p></div>
+        <div class="weapon-back"><span class="wb-mark">✦</span><p>把一种语言的故事，讲给另一种文化听。</p><small>TRANSLATION → GROWTH</small></div>
+      </div>
+    </div>
+    <div class="weapon" data-tilt>
+      <div class="weapon-inner">
+        <div class="weapon-front"><span>02</span><div class="weapon-glyph">数</div><h4>数据与工具</h4><p>SQL · 剪映 · Yicat · Aegisub · Excel</p></div>
+        <div class="weapon-back"><span class="wb-mark">✦</span><p>用数据找到杠杆，用工具放大杠杆。</p><small>DATA → DECISION</small></div>
+      </div>
+    </div>
+    <div class="weapon" data-tilt>
+      <div class="weapon-inner">
+        <div class="weapon-front"><span>03</span><div class="weapon-glyph">AI</div><h4>AI 前沿</h4><p>即梦 · 可灵 · Midjourney · Gemini · Claude · Codex</p></div>
+        <div class="weapon-back"><span class="wb-mark">✦</span><p>让想象变成可交付的素材与体验。</p><small>IMAGINE → SHIP</small></div>
+      </div>
+    </div>
+    <div class="weapon" data-tilt>
+      <div class="weapon-inner">
+        <div class="weapon-front"><span>04</span><div class="weapon-glyph">法</div><h4>方法论</h4><p>看清问题 → 找到杠杆 → 快速验证 → 做成体验</p></div>
+        <div class="weapon-back"><span class="wb-mark">✦</span><p>把增长，做成可以复用的作品。</p><small>INSIGHT → IMPACT</small></div>
+      </div>
+    </div>
+    <div class="weapon" data-tilt>
+      <div class="weapon-inner">
+        <div class="weapon-front"><span>05</span><div class="weapon-glyph">商</div><h4>商业与财务</h4><p>CMA 美国管理会计师 · 预算引入 · ROAS 量化</p></div>
+        <div class="weapon-back"><span class="wb-mark">✦</span><p>感性的内容，配得上理性的账本。</p><small>CREATIVE → ROI</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 终局档案 ============ -->
+<section class="finale" id="finale">
+  <div class="section-head">
+    <div class="eyebrow">FINAL ARCHIVE / 终局档案</div>
+    <h2>集齐五个我</h2>
+    <p class="finale-sub">我走过的每一步，都是为了带着积累的宝藏拼图，完整地站在你面前。</p>
+  </div>
+  <div class="carousel-wrap">
+    <button class="car-nav car-prev" id="carPrev" aria-label="上一张">‹</button>
+    <div class="blindbox-carousel" id="blindboxCarousel">
+      <div class="blindbox glow-ring" data-char="work" data-tip="ENFJ 水瓶座 · 跨部门沟通与执行力 MAX">
+        <video autoplay muted loop playsinline preload="metadata"><source src="assets/videos/work-girl.mp4" type="video/mp4"></video>
+        <span class="bb-name">工作女孩</span>
+      </div>
+      <div class="blindbox glow-ring" data-char="drama" data-tip="欧美日韩文学影视 · 网文短剧乙游爱好者">
+        <video autoplay muted loop playsinline preload="metadata"><source src="assets/videos/drama-girl.mp4" type="video/mp4"></video>
+        <span class="bb-name">看剧女孩</span>
+      </div>
+      <div class="blindbox glow-ring" data-char="football" data-tip="数据意识佳 · 大促 PMO 与整合营销操盘">
+        <video autoplay muted loop playsinline preload="metadata"><source src="assets/videos/football-girl.mp4" type="video/mp4"></video>
+        <span class="bb-name">看球女孩</span>
+      </div>
+      <div class="blindbox glow-ring" data-char="tarot" data-tip="对创新事物好奇 · 主动探索 AI 工具">
+        <video autoplay muted loop playsinline preload="metadata"><source src="assets/videos/tarot-girl.mp4" type="video/mp4"></video>
+        <span class="bb-name">玄学女孩</span>
+      </div>
+      <div class="blindbox glow-ring" data-char="skater" data-tip="美高 Tom Boy · 推理悬疑 / 极限运动 / 组队开黑">
+        <video autoplay muted loop playsinline preload="metadata"><source src="assets/videos/skater-girl.mp4" type="video/mp4"></video>
+        <span class="bb-name">滑板少女</span>
+      </div>
+    </div>
+    <button class="car-nav car-next" id="carNext" aria-label="下一张">›</button>
+  </div>
+  <div class="car-dots" id="carDots"></div>
+  <div class="bb-tip" id="bbTip"></div>
+  <div class="contact">
+    <button class="plane-btn" id="planeBtn">
+      <svg viewBox="0 0 24 24" width="34" height="34"><path d="M2 12l20-9-7 9 7 9-20-9 8-3-8-3z" fill="currentColor"/></svg>
+      <span>发送纸飞机</span>
+    </button>
+    <div class="contact-links">
+      <span>719421928@qq.com</span>
+      <span>15852881932</span>
+      <span>微信 13921416140</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 作品阅读浮窗 · 西式宫廷牛皮纸 ============ -->
+<div class="modal" id="storyModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-sheet">
+    <div class="sheet-corner tl">❧</div>
+    <div class="sheet-corner tr">❧</div>
+    <div class="sheet-corner bl">❧</div>
+    <div class="sheet-corner br">❧</div>
+    <div class="wax-seal">TX</div>
+    <button class="modal-close" data-close>×</button>
+    <div class="modal-switch">
+      <button data-goto="bus">Bus No.308</button>
+      <button data-goto="comrade">Comrade &amp; AWOL</button>
+      <button data-goto="lemon">Day-Old Lemon Tea</button>
+      <button data-goto="pipe">Pipe Dream</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- ============ 抽卡开卡浮层：翻面档案 + 角色聊天 ============ -->
+<div class="draw-overlay" id="drawOverlay" aria-hidden="true">
+  <div class="draw-beam"></div>
+  <div class="draw-ring"></div>
+
+  <!-- 卡片本体：正反双面 -->
+  <div class="draw-card" id="drawCard">
+    <button class="draw-close" id="drawClose" aria-label="关闭">×</button>
+    <div class="draw-inner" id="drawInner">
+      <!-- 正面 -->
+      <div class="draw-face draw-front">
+        <div class="draw-rarity" id="drawRarity">SSR · RARE</div>
+        <video id="drawVideo" autoplay muted loop playsinline></video>
+        <img id="drawImg" alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" style="display:none">
+        <h3 id="drawTitle">工作女孩</h3>
+        <p id="drawDesc"></p>
+        <button class="draw-flip-btn" id="flipToProfile">查看人设档案 ↻</button>
+      </div>
+      <!-- 背面：人设档案 -->
+      <div class="draw-face draw-back">
+        <div class="db-title" id="dbTitle"></div>
+        <div class="db-chips" id="dbChips"></div>
+        <div class="db-slogan" id="dbSlogan"></div>
+        <div class="db-items" id="dbItems"></div>
+        <div class="db-actions">
+          <button class="db-chat-btn" id="dbChatBtn">和她聊聊 →</button>
+          <button class="db-back" id="flipBack">← 返回卡片</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 角色聊天面板 -->
+  <div class="chat-panel" id="chatPanel" hidden>
+    <div class="chat-head">
+      <span class="chat-avatar" id="chatDot"></span>
+      <span class="chat-meta">
+        <span class="chat-who" id="chatWho"></span>
+        <span class="chat-status" id="chatStatus">在线 · 刚刚更新</span>
+      </span>
+      <button class="chat-close" id="chatClose" aria-label="关闭">×</button>
+    </div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="chat-wechat" id="chatWechat" hidden>想继续聊，加微信 <b>13921416140</b>，备注来意即可。</div>
+    <div class="chat-foot">
+      <input id="chatInput" type="text" placeholder="发一句你想聊的…" autocomplete="off">
+      <button id="chatSend">发送</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- 贯穿线索：一封随滚动飘动的信，呼应故事区的信封叙事 -->
+<div class="flying-letter" id="flyingLetter" aria-hidden="true">
+  <svg viewBox="0 0 48 34" width="48" height="34">
+    <rect x="1" y="1" width="46" height="32" rx="3" fill="#f7f6f1" stroke="#7b5cd6" stroke-width="1.6"/>
+    <path d="M2 4 L24 19 L46 4" fill="none" stroke="#7b5cd6" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M2 32 L18 19 M46 32 L30 19" fill="none" stroke="#c9c5b8" stroke-width="1.3"/>
+    <circle cx="24" cy="19" r="3.4" fill="#c9f24d" stroke="#111" stroke-width="1"/>
+  </svg>
+</div>
+
+<div class="toast" id="toast">邮箱已复制 ✓</div>
+
+<script src="js/stories.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
